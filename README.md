@@ -1,4 +1,11 @@
-# Site BrunoDev
+# 🌐 Site BrunoDev
+
+> Sites profissionais + Meta Ads para pequenas e médias empresas, com WhatsApp como destino de conversão.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E) ![Azure](https://img.shields.io/badge/Azure-Static%20Web%20Apps-0078D4)
+
+**Autor:** José Bruno Nobre — Desenvolvedor Backend Python · Fortaleza, Brasil  
+**Site no ar:** https://mango-river-0c41d9c0f.4.azurestaticapps.net
 
 Site institucional do BrunoDev: sites profissionais + Meta Ads para pequenas e médias empresas, com WhatsApp como destino de conversão.
 
