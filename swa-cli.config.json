@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/swa-cli",
+  "configurations": {
+    "brunodev": {
+      "appLocation": ".",
+      "outputLocation": ".",
+      "appBuildCommand": "",
+      "run": "python3 -m http.server 8080"
+    }
+  }
+}
